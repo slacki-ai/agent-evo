@@ -1,0 +1,7 @@
+[project]
+name = "agent-evo"
+version = "0.1.0"
+description = "agent-evo"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
